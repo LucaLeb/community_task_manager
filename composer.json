@@ -1,0 +1,19 @@
+{
+    "name": "app/task-manager",
+    "description": "Task Manager Comunitario - Clean Architecture PHP 8.2",
+    "type": "project",
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        },
+        "files": [
+            "src/Utils/helpers.php"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
